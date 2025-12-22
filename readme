@@ -1,0 +1,9 @@
+//--.front run give this 
+
+//cd frontend
+//python -m http.server 5500
+
+//--> chrome paste this
+
+//http://localhost:5500
+

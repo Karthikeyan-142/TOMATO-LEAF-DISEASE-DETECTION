@@ -1,0 +1,6 @@
+train: dataset/images/train/images
+val: dataset/images/valid/images
+test: dataset/images/test/images
+
+nc: 7
+names: ['Bacterial_Spot', 'Early_Blight', 'Healthy', 'Late_Blight', 'Leaf_Mold', 'Target_Spot', 'Black_Spot']
