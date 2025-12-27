@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated data
+backend/uploads/
+backend/outputs/
+runs/
+
+# Model files
+*.pt
+
+# Environment
+.env
+

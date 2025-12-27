@@ -7,50 +7,52 @@
 </head>
 <body>
 
-  <h1 class="title">TOMATO LEAF DISEASE DETECTION</h1>
+<h1 class="title">TOMATO LEAF DISEASE DETECTION</h1>
 
-  <!-- Upload -->
-  <div class="upload-box">
-    <label class="upload-btn">
-      Download Image
-      <input type="file" id="imageUpload" accept="image/*" hidden>
-    </label>
+<!-- Upload -->
+<div class="upload-box">
+  <label class="upload-btn">
+    Download Image
+    <input type="file" id="imageUpload" accept="image/*" hidden>
+  </label>
+
+  <!-- CAMERA BUTTON -->
+  <button class="upload-btn" id="cameraBtn">Camera</button>
+  <button class="upload-btn hidden" id="captureBtn">Capture</button>
+</div>
+
+<!-- CAMERA PREVIEW -->
+<video id="video" class="hidden" autoplay></video>
+<canvas id="canvas" class="hidden"></canvas>
+
+<!-- Images -->
+<div class="image-container hidden" id="imageSection">
+  <div class="image-box">
+    <h3>Original Image</h3>
+    <img id="originalImage">
   </div>
 
-  <!-- Images -->
-  <div class="image-container hidden" id="imageSection">
-    <div class="image-box">
-      <h3>Original Image</h3>
-      <img id="originalImage">
-    </div>
-
-    <div class="image-box">
-      <h3>Predicted Image</h3>
-      <img id="predictedImage">
-    </div>
+  <div class="image-box">
+    <h3>Predicted Image</h3>
+    <img id="predictedImage">
   </div>
+</div>
 
-  <!-- Status -->
-  <p id="statusText" class="status"></p>
+<p id="statusText" class="status"></p>
 
-  <!-- Detection Output -->
-  <h2 class="hidden" id="detHead">Image Detection Output</h2>
-  <table id="detectTable" class="hidden"></table>
+<h2 class="hidden" id="detHead">Image Detection Output</h2>
+<table id="detectTable" class="hidden"></table>
 
-  <!-- Model Performance -->
-  <h2 class="hidden" id="perfHead">Model Performance</h2>
-  <table id="metricTable" class="hidden"></table>
+<h2 class="hidden" id="perfHead">Model Performance</h2>
+<table id="metricTable" class="hidden"></table>
 
-  <!-- Final Result -->
-  <h2 class="hidden" id="finalHead">Final Result</h2>
-  <table id="finalTable" class="hidden"></table>
+<h2 class="hidden" id="finalHead">Final Result</h2>
+<table id="finalTable" class="hidden"></table>
 
-  <!-- Footer -->
-  <div class="footer hidden" id="slogan">
+<div class="footer hidden" id="slogan">
   Go Green 🌱 | Breathe Clean 🍃
 </div>
 
-
-  <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

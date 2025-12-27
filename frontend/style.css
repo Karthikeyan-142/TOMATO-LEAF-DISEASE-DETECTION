@@ -22,6 +22,7 @@ body {
   border-radius: 6px;
   cursor: pointer;
   font-size: 16px;
+  margin: 5px;
 }
 
 .image-container {
@@ -43,9 +44,11 @@ body {
   border-radius: 8px;
 }
 
-h2 {
-  color: #2e7d32;
-  margin-top: 30px;
+video {
+  width: 300px;
+  margin-top: 15px;
+  border: 2px solid #2e7d32;
+  border-radius: 10px;
 }
 
 table {
@@ -74,7 +77,6 @@ th {
   background: #2e7d32;
   color: white;
   padding: 12px;
-  font-size: 16px;
 }
 
 .hidden {
