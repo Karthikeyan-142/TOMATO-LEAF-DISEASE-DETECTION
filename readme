@@ -1,10 +1,56 @@
-//--.front run give this 
+Tomato Leaf Disease Prediction
+Overview
+Tomato Leaf Disease Prediction is a deep learning–based web application that detects and classifies tomato leaf diseases using image analysis. It uses the YOLO object detection model to deliver fast and accurate predictions, helping in early disease diagnosis and better crop management.
+The system supports image upload and camera-based detection for real-world agricultural use.
 
-//cd frontend
-//python -m http.server 5500
+Poblem Statement
+Tomato leaf diseases can reduce crop yield if not detected early. Manual inspection is slow, labor-intensive, and error-prone. An automated and reliable detection system is required.
 
-//--> chrome paste this
+Proposed Solution
+*A YOLO-based deep learning model is trained on tomato leaf images to detect multiple diseases from a single image.
+*A simple web interface allows users to upload images or capture them using a webcam and view prediction results instantly.
 
-//http://localhost:5500
+Key Features
+
+*YOLO-based deep learning disease detection
+*Multi-disease detection in a single image
+*Image upload & webcam capture support
+*Displays bounding boxes, disease name, and confidence
+*Model metrics: Accuracy, Precision, Recall, F1-score, mAP
+*Clean and user-friendly web interface
+
+Camera Detection
+
+*Live webcam capture from browser
+*Automatic capture-to-prediction flow
+*Camera stops after capture
+*Instant result display
+
+Technologies Used
+
+Deep Learning: YOLO (Ultralytics), PyTorch
+Backend: Python, Flask, OpenCV, NumPy
+Frontend: HTML, CSS, JavaScript, Camera API
+Hardware: NVIDIA GPU (optional)
+
+
+
+Conclusion
+
+This project shows the effective use of deep learning and computer vision in agriculture by providing a fast, accurate, and user-friendly tomato leaf disease detection system.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
